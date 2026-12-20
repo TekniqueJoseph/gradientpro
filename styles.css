@@ -12,7 +12,7 @@ body{
 }
 /* container for background image and text - DOES NOT HAVE HEIGHT ON ITS OWN OR WITH IMAGE ONLY*/
 .catch{
-    background-image: url('images/run.jpg');
+    background-image:linear-gradient(to left,rgba(189, 19, 19, 0.7),rgba(202, 175, 53, 0.6)), url('images/run.jpg');
     height:60vh;
     background-repeat: no-repeat;
     background-size: cover;
@@ -36,15 +36,15 @@ ul li:hover{
 .slogan{
     position: relative;
     width: 15%;
-    top: 77%;
-    left: 64%;
+    top: 66%;
+    left: 72%;
 }
 .slogan p{
     margin-top: 0;
-    margin-bottom: 12px;
-    color: rgb(6, 88, 54);
-    font-weight: 500;
-    font-size: 20px;
+    margin-bottom: 30px;
+    color: rgb(17, 63, 5);
+    font-weight: 400;
+    font-size: 19px;
 }
 button{
     margin-top: -8px;
