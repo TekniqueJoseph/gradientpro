@@ -65,7 +65,7 @@ button:hover{
     text-align: center;
     height: 40vh;
     background-color: rgb(8, 53, 10);
-    /* border: 1px solid red; */
+    border: 1px solid orangered;
 }
 .story{
     /* float: right; */
